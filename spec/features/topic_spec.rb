@@ -5,7 +5,7 @@ RSpec.describe "Topics", type: :feature do
 
   it "before creating a new topic it cannot be published" do
     visit root_path
-    click_link "Manage Topics"
+    click_link "Manage topics"
     click_link "Create a Topic"
 
     expect(page).to_not have_button("Publish")
@@ -29,7 +29,7 @@ RSpec.describe "Topics", type: :feature do
     create(:guide, editions: [build(:edition, title: "Guide 2")])
 
     visit root_path
-    click_link "Manage Topics"
+    click_link "Manage topics"
     click_link "Create a Topic"
 
     fill_in "Title", with: "The title"
@@ -54,7 +54,7 @@ RSpec.describe "Topics", type: :feature do
     create(:topic, title: "Agile Delivery", path: "/service-manual/agile-delivery-topic")
 
     visit root_path
-    click_link "Manage Topics"
+    click_link "Manage topics"
     click_link "Agile Delivery"
 
     expect(page).to have_link("Preview", href: %r{/service-manual/agile-delivery-topic})
@@ -71,7 +71,7 @@ RSpec.describe "Topics", type: :feature do
     create(:topic, title: "Agile Delivery")
 
     visit root_path
-    click_link "Manage Topics"
+    click_link "Manage topics"
     click_link "Agile Delivery"
 
     fill_in "Description", with: "Updated description"
@@ -92,7 +92,7 @@ RSpec.describe "Topics", type: :feature do
       .once.with(topic.content_id)
 
     visit root_path
-    click_link "Manage Topics"
+    click_link "Manage topics"
     click_link "Technology"
 
     click_on "Publish"
@@ -121,7 +121,7 @@ RSpec.describe "topic editor", type: :feature do
       description: "A Description",
     )
     visit root_path
-    click_link "Manage Topics"
+    click_link "Manage topics"
     click_link "Topic 1"
     expect(page).to have_link "View", href: "http://www.dev.gov.uk/service-manual/topic1"
   end
