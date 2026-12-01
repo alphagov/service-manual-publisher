@@ -21,7 +21,7 @@ RSpec.describe "Slug migration", type: :feature do
   def manage_migrations
     visit root_path
     within "nav" do
-      click_link "Manage Migrations"
+      click_link "Manage migrations"
     end
   end
 
