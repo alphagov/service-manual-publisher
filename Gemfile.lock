@@ -237,7 +237,7 @@ GEM
     hashdiff (2.0.0)
     hashie (5.2.0)
       logger
-    highline (3.1.2)
+    highline (3.1.4)
       reline
     htmlentities (4.4.2)
     http-accept (1.7.0)
